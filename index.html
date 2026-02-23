@@ -1,0 +1,113 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Artoriaa | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="noise"></div>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#home">ARTORIAA</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="mainNav">
+        <span></span><span></span>
+      </button>
+      <nav id="mainNav" class="main-nav">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero container">
+      <div class="hero-copy reveal">
+        <p class="eyebrow">Frontend Developer + Network Enthusiast</p>
+        <h1>Building clean interfaces with a punchy visual style.</h1>
+        <p class="hero-text">
+          I create responsive websites and practical network setups with focus on clarity,
+          performance, and reliable user experience.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#projects">View Projects</a>
+          <a class="btn btn-ghost" href="#contact">Contact Me</a>
+        </div>
+      </div>
+      <div class="hero-card reveal">
+        <img src="img/profile.jpeg" alt="Portrait of Artoriaa">
+        <div class="card-meta">
+          <p>Available for freelance</p>
+          <p>Based in Indonesia</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section container reveal">
+      <h2>About</h2>
+      <p>
+        I work with HTML, CSS, and JavaScript for modern web development, and I also handle
+        networking tasks like router and switch setup, cabling, and troubleshooting on Cisco,
+        MikroTik, and Fortinet devices.
+      </p>
+    </section>
+
+    <section id="skills" class="section container">
+      <h2 class="reveal">Core Skills</h2>
+      <div class="skills-grid">
+        <article class="skill reveal">
+          <h3>Frontend</h3>
+          <p>Responsive layout, modern CSS, clean JavaScript interactions.</p>
+        </article>
+        <article class="skill reveal">
+          <h3>Networking</h3>
+          <p>Router/switch configuration, LAN setup, and issue diagnostics.</p>
+        </article>
+        <article class="skill reveal">
+          <h3>Creative Editing</h3>
+          <p>Video and photo editing workflow with fast turnaround.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="projects" class="section container">
+      <h2 class="reveal">Selected Work</h2>
+      <div class="project-grid">
+        <article class="project reveal">
+          <h3>Personal Portfolio v2</h3>
+          <p>Interactive portfolio with motion transitions and optimized mobile navigation.</p>
+          <span>HTML - CSS - JS</span>
+        </article>
+        <article class="project reveal">
+          <h3>Small Office Network</h3>
+          <p>Configured segmented local network and secured routing policies for stability.</p>
+          <span>Cisco - MikroTik</span>
+        </article>
+        <article class="project reveal">
+          <h3>Certificate Showcase</h3>
+          <p>Built a lightweight gallery page to present professional certificates clearly.</p>
+          <span>UI/UX - Frontend</span>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact" class="site-footer">
+    <div class="container reveal">
+      <h2>Contact</h2>
+      <p>Email: artoriaaXpendragon@gmail.com</p>
+      <p>Phone: 0856-9378-8686</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
